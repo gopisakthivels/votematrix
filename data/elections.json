@@ -1,0 +1,170 @@
+[
+  {
+    "constituency": "Gummidipoondi",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Ponneri",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "INC",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "INC",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Tiruttani",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Thiruvallur",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Poonamallee",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Avadi",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Maduravoyal",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Ambattur",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Madhavaram",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Thiruvottiyur",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "CPI(M)/DMK+",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "CPI(M)/DMK+",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Dr. Radhakrishnan Nagar",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "DMK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "DMK",
+        "voteShare": 0
+      }
+    ]
+  },
+  {
+    "constituency": "Perambur",
+    "zone": "North",
+    "confidence": "Lean",
+    "winnerParty": "TVK",
+    "summary": "Predicted from uploaded dataset.",
+    "candidates": [
+      {
+        "name": "TBD",
+        "party": "TVK",
+        "voteShare": 0
+      }
+    ]
+  }
+]
